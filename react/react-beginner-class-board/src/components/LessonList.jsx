@@ -1,8 +1,8 @@
         const lessons = [
-          'HTML Basics',
-          'CSS Basics',
-          'JavaScript Intro',
-          'React Components'
+          '7 Major Approaches to Psychology',
+          'Psychology of Memory',
+          'Sleep & Sleep Disorders',
+          'Psychoactive Substances'
         ]
 
         export default function LessonList() {

@@ -9,7 +9,12 @@
               <Header />
               <section className="card">
                 <h2>Course Overview</h2>
-                <p>Edit this paragraph to describe the class and what students will learn.</p>
+                <p>General Psychology is a survey of the major
+                  psychological topics, theories, and approaches
+                  to the scientific study of behavior and mental
+                  processes. I am copying this information directly
+                  from my college course syllabus lol
+                </p>
               </section>
               <LessonList />
               <Supplies />

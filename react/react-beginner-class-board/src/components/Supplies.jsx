@@ -1,4 +1,9 @@
-        const supplies = ['Laptop', 'Notebook', 'Internet', 'Code Editor', 'Browser']
+        const supplies = [
+          'Laptop', 
+          'Notebook', 
+          'Textbook', 
+          'Pencil', 
+          'Highlighter']
 
         export default function Supplies() {
           return (
