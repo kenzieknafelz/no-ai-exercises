@@ -2,7 +2,7 @@
           return (
             <header className="card header">
               <h1>My React Profile</h1>
-              <p>Edit the components below to make this page your own.</p>
+              <p>˗ˏˋ ★ ˎˊ˗ Welcome to Kenzie's awesome React profile! ˗ˏˋ ★ ˎˊ˗</p>
             </header>
           )
         }
