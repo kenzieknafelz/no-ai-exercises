@@ -26,29 +26,32 @@
     </ol>
   </div>
 
-  <button onclick="runShoppingList()">Show Shopping List</button>
+  <button onclick="runGroceryList()">Show Shopping List</button>
   <div id="output" class="box">Output will appear here.</div>
 
   <script>
-    function runShoppingList() {
+    function runGroceryList() {
       const output = document.getElementById("output");
 
       // STUDENTS: replace this starter solution with your own work
-      const shoppingList = ["Milk", "Bread", "Eggs", "Apples", "Rice"];
+      const groceryList = ['Cereal', 'Eggs', 'Milk', 'Ham', 'Cheese'];
 
-      function showListCount() {
-        return shoppingList.length;
+      function showlistCount() {
+        return groceryList.length;
       }
+    
+      let html = 'Shopping List:<ul>';
+        for (let i = 0; i < groceryList.length; i++) {
+          html += "<li>" + groceryList[i] + "</li>";
+        }
+        html += "<ul>";
+        html += "<strong>Total Items:</strong> " + showlistCount();
 
-      let html = "<strong>Shopping List:</strong><ul>";
-      for (let i = 0; i < shoppingList.length; i++) {
-        html += "<li>" + shoppingList[i] + "</li>";
-      }
-      html += "</ul>";
-      html += "<strong>Total Items:</strong> " + showListCount();
-
-      output.innerHTML = html;
+        output.innerHTML = html;
     }
   </script>
+  <!-- I felt confident about creating the array and
+   returning the list length, but I'm not super confident
+   with creating the loop to display all of the items. -->
 </body>
 </html>
